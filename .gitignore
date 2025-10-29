@@ -1,0 +1,28 @@
+# 🧠 Node.js dependencies
+node_modules/
+
+# 🚫 Environment file (keep secrets private)
+.env
+
+# 📄 Ignore README file
+README.md
+# 🏗️ Build output
+dist/
+build/
+
+# ⚙️ Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 💻 OS generated files
+.DS_Store
+Thumbs.db
+
+# 🚀 TypeScript cache
+*.tsbuildinfo
+
+# 💾 VSCode settings
+.vscode/
